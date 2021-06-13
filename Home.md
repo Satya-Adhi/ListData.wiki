@@ -8,3 +8,4 @@
 * Pekan 7 : Menerapkan autentikasi pada registrasi dan login
 
 # Gambaran tampilan awal
+![Browser Window](https://user-images.githubusercontent.com/83171406/121807607-0ca53a80-cc7f-11eb-9e36-b3ec0d772243.png)
